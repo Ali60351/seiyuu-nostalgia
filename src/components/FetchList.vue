@@ -53,7 +53,7 @@
 <script>
 import axios from "axios";
 import {getErrorMessage} from "../utils";
-import {Enums, Dictionaries} from "../constants";
+import {Enums, Dictionaries, MAL_PROXY_URL} from "../constants";
 
 export default {
   props: {
@@ -150,32 +150,16 @@ export default {
         }
       });
     },
-    fetchMALUser: async function() {
-      let complete = false;
-      let page = 1;
-      const idList = [];
+    fetchMALUser: function() {
       this.loading = true;
 
-      while(!complete) {
-        try {
-          const url = `https://api.jikan.moe/v3/user/${this.username}/animelist/completed/${page}`;
-          const results = await axios.get(url);
-
-          results.data.anime.forEach(anime => idList.push(anime.mal_id));
-
-          if (results.data.anime.length < 300) {
-            complete = true;
-          } else {
-            page += 1;
-          }
-        } catch (err) {
-          this.$emit("showSnackbar", "error", String(err));
-          complete = true;
-        }
-      }
-
-      this.loading = false;
-      this.$emit("setList", idList);
+      axios.get(MAL_PROXY_URL, { params: { username: this.username } }).then(res => {
+        this.loading = false;
+        this.$emit("setList", res.data.ids);
+      }).catch(err => {
+        this.loading = false;
+        this.$emit("showSnackbar", "error", getErrorMessage(err));
+      });
     }
   }
 };
