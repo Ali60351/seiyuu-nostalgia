@@ -1,0 +1,13 @@
+allowBuilds:
+  core-js: false
+  ejs: false
+  fsevents: false
+  yorkie: false
+
+# webpack 4 needs this on Node 17 and later
+nodeOptions: --openssl-legacy-provider
+
+# Vue CLI loads webpack loaders by name, so they must sit at the top of node_modules
+publicHoistPattern:
+  - "*-loader"
+  - "@vue/babel-preset-app"

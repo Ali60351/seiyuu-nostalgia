@@ -13,7 +13,7 @@ somewhere before and got curious about it? This website is exists exactly to sat
 
 ## APIs Utilized
 
-1. [Jikan API v3](https://jikan.moe/) is used to get `MyAnimeList` user
+1. [MyAnimeList API v2](https://myanimelist.net/apiconfig/references/api/v2) is used to get `MyAnimeList` user, through a Cloudflare Worker ([worker/mal-proxy.js](worker/mal-proxy.js)). The Worker needs a secret named `MAL_CLIENT_ID`.
 2. [AniList API v2](https://anilist.gitbook.io/anilist-apiv2-docs/) is used to get `AniList` user, anime, voice actors and characters.
 
 ## Report
