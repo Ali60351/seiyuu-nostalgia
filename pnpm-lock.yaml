@@ -4367,8 +4367,8 @@ packages:
     peerDependencies:
       webpack: ^4.0.0 || ^5.0.0
 
-  terser@4.6.3:
-    resolution: {integrity: sha512-Lw+ieAXmY69d09IIc/yqeBqXpEQIpDGZqT34ui1QWXIUpR2RjbqEkT8X7Lgex19hslSqcWM5iMN2kM11eMsESQ==}
+  terser@4.8.2:
+    resolution: {integrity: sha512-NkZpvrU8jdSI9KDqpiVyXT+pa2/SLDKnQ1/G2/2ukjT1sFfNvOAc8Nm0ftQUrvBs0miGLVIA9lW00f9Ld5IDFA==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -9793,7 +9793,7 @@ snapshots:
       schema-utils: 1.0.0
       serialize-javascript: 2.1.2
       source-map: 0.6.1
-      terser: 4.6.3
+      terser: 4.8.2
       webpack: 4.41.5(supports-color@6.1.0)
       webpack-sources: 1.4.3
       worker-farm: 1.7.0
@@ -9806,13 +9806,13 @@ snapshots:
       schema-utils: 2.6.4
       serialize-javascript: 2.1.2
       source-map: 0.6.1
-      terser: 4.6.3
+      terser: 4.8.2
       webpack: 4.41.5(supports-color@6.1.0)
       webpack-sources: 1.4.3
     transitivePeerDependencies:
       - bluebird
 
-  terser@4.6.3:
+  terser@4.8.2:
     dependencies:
       acorn: 8.19.2
       commander: 2.20.3
