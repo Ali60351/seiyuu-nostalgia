@@ -2488,8 +2488,8 @@ packages:
     resolution: {integrity: sha512-ZTTX0MWrsQ2ZAhA1cejAwDLycFsd7I7nVtnkT3Ol0aqodaKW+0CTZDQ1uBv5whptCnc8e8HeRRJxRs0kmm/Qfw==}
     engines: {node: '>= 0.6'}
 
-  http-parser-js@0.4.10:
-    resolution: {integrity: sha512-ln7+HeZl3lL3PNRX9Y6ub4i8xcgQ0mO2J//ic97dR7tEXB+6IKAjx8JCCmEkwKiMcR2jidU9xNolz1fEyyf/Jg==}
+  http-parser-js@0.5.10:
+    resolution: {integrity: sha512-Pysuw9XpUq5dVc/2SMHpuTY01RFl8fttgcyunjL7eEMhGM3cI4eOmiCycJDVCo/7O7ClfQD3SaI6ftDzqOXYMA==}
 
   http-proxy-middleware@0.19.1:
     resolution: {integrity: sha512-yHYTgWMQO8VvwNS22eLLloAkvungsKdKTLO8AJlftYIKNfJr3GK3zK0ZCfzDDGUBttdGc8xFy1mCitvNKQtC3Q==}
@@ -4729,13 +4729,13 @@ packages:
       webpack-command:
         optional: true
 
-  websocket-driver@0.7.3:
-    resolution: {integrity: sha512-bpxWlvbbB459Mlipc5GBzzZwhoZgGEZLuqPaR0INBGnPAY1vdBX6hPnoFXiw+3yWxDuHyQjO2oXTMyS8A5haFg==}
-    engines: {node: '>=0.8.0'}
+  websocket-driver@0.8.3:
+    resolution: {integrity: sha512-p8+UX0d2H+gKfbaHOhr201sNQ/+vmkCULSGqRJp5pOxzOG8KKGnbuzqDuhoPqnKNC/vgM1c0COdMKSTjasDNpA==}
+    engines: {node: '>=0.10.0'}
 
-  websocket-extensions@0.1.3:
-    resolution: {integrity: sha512-nqHUnMXmBzT0w570r2JpJxfiSD1IzoI+HGVdd3aZ0yNi3ngvQ4jv1dtHt5VGxfI2yj5yqImPhOK4vmIh2xMbGg==}
-    engines: {node: '>=0.8.0'}
+  websocket-extensions@0.3.0:
+    resolution: {integrity: sha512-BPYQfFy0QTIibncavBZWTnHn1SpJzq1f+2u6qPN6SnoaTwKNV5U/PKhgddcmGdPZuPnXXw41AYi0u8BqOkbEbA==}
+    engines: {node: '>=0.10.0'}
 
   when@3.6.4:
     resolution: {integrity: sha512-d1VUP9F96w664lKINMGeElWdhhb5sC+thXM+ydZGU3ZnaE09Wv6FaS+mpM9570kcDs/xMfcXJBTLsMdHEFYY9Q==}
@@ -7350,11 +7350,11 @@ snapshots:
 
   faye-websocket@0.10.0:
     dependencies:
-      websocket-driver: 0.7.3
+      websocket-driver: 0.8.3
 
   faye-websocket@0.11.3:
     dependencies:
-      websocket-driver: 0.7.3
+      websocket-driver: 0.8.3
 
   figgy-pudding@3.5.1: {}
 
@@ -7783,7 +7783,7 @@ snapshots:
       statuses: 1.5.0
       toidentifier: 1.0.0
 
-  http-parser-js@0.4.10: {}
+  http-parser-js@0.5.10: {}
 
   http-proxy-middleware@0.19.1(supports-color@6.1.0):
     dependencies:
@@ -10299,13 +10299,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  websocket-driver@0.7.3:
+  websocket-driver@0.8.3:
     dependencies:
-      http-parser-js: 0.4.10
+      http-parser-js: 0.5.10
       safe-buffer: 5.2.0
-      websocket-extensions: 0.1.3
+      websocket-extensions: 0.3.0
 
-  websocket-extensions@0.1.3: {}
+  websocket-extensions@0.3.0: {}
 
   when@3.6.4: {}
 
