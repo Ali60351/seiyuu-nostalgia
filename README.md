@@ -5,6 +5,20 @@
 While watching a new Anime have you ever felt that you have heard the voice of a specfic character
 somewhere before and got curious about it? This website is exists exactly to sate that curiosity.
 
+## Screenshots
+
+Search for the anime you are watching:
+
+![Search box listing Steins;Gate titles](docs/screenshots/search.jpg)
+
+Select a character:
+
+![Steins;Gate characters with their voice actors](docs/screenshots/characters.jpg)
+
+See who else that voice actor has played in anime you have completed:
+
+![Mamoru Miyano's other characters](docs/screenshots/results.jpg)
+
 ## Steps
 
 1. Fetch user's completed Anime List via `MyAnimeList` or `AniList`.
