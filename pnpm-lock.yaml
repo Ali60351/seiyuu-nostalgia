@@ -4782,8 +4782,8 @@ packages:
     resolution: {integrity: sha512-/lg70HAjtkUgWPVZhZcm+T4hkL8Zbtp1nFNOn3lRrxnlv50SRBv7cR7RqR+GMsd3hUXy9hWBo4CHTbFTcOYwig==}
     engines: {node: '>=4'}
 
-  ws@6.2.1:
-    resolution: {integrity: sha512-GIyAXC2cB7LjvpgMt9EKS2ldqr0MTrORaleiOno6TweZ6r3TKtoFQWay/2PceJ3RuBasOHzXNn5Lrw1X0bEjqA==}
+  ws@6.2.9:
+    resolution: {integrity: sha512-sicGBybJUapuqelKk7Y2LOEFUFYgDXBnEZYmHzXTTCLrrCnBrKBPOs7RflQOG4aHEh31Anf9C81XJLG4tdETpQ==}
     peerDependencies:
       bufferutil: ^4.0.1
       utf-8-validate: ^5.0.2
@@ -10197,7 +10197,7 @@ snapshots:
       lodash: 4.17.15
       mkdirp: 0.5.1
       opener: 1.5.1
-      ws: 6.2.1
+      ws: 6.2.9
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -10251,7 +10251,7 @@ snapshots:
       webpack: 4.41.5(supports-color@6.1.0)
       webpack-dev-middleware: 3.7.2(webpack@4.41.5(supports-color@6.1.0))
       webpack-log: 2.0.0
-      ws: 6.2.1
+      ws: 6.2.9
       yargs: 12.0.5
     transitivePeerDependencies:
       - bufferutil
@@ -10352,7 +10352,7 @@ snapshots:
     dependencies:
       mkdirp: 0.5.1
 
-  ws@6.2.1:
+  ws@6.2.9:
     dependencies:
       async-limiter: 1.0.1
 
